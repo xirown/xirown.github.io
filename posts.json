@@ -5,8 +5,27 @@
     "author": "양갱",
     "url": ""
   },
-  "generatedAt": "2026-11-27T08:57:12",
+  "generatedAt": "2026-12-02T09:42:58",
   "posts": [
+    {
+      "slug": "beyond-watermarks-2027",
+      "title": "워터마크와 금속탐지기 너머, 왜 수능만 논의에서 빠졌는가",
+      "category": "Edu",
+      "date": "2026-12-02",
+      "summary": "장비도 기준도 없이 내려온 내신·대학 시험 지침부터 AI 차단 워터마크 시험지까지. 단속이 앞서는 사이, 정작 바뀌어야 할 수능 평가 체계가 논의에서 빠진 이유를 짚는다.",
+      "cover": "assets/hero.jpg",
+      "tags": [
+        "수능",
+        "AI 부정행위",
+        "내신",
+        "평가제도",
+        "교육정책"
+      ],
+      "author": "양갱",
+      "featured": false,
+      "minutes": 4,
+      "file": "posts/beyond-watermarks-2027.md"
+    },
     {
       "slug": "beyond-crackdown-2027",
       "title": "단속과 엄포 너머, 우리는 무엇을 평가하려 하는가",
