@@ -4,6 +4,7 @@ category: Main
 date: 2026-12-04
 summary: 짧은 영상과 자동 생성된 문장이 넘쳐날수록, 시간과 마음을 들여 끝까지 써 내려간 사람의 글이 더 귀해질 거라 믿는다.
 tags: 블로그, 글쓰기, 숏폼, AI, 생각
+cover: assets/covers/why-long-form-and-human-writing.jpg
 featured: false
 ---
 
