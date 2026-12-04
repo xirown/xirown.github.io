@@ -5,8 +5,27 @@
     "author": "양갱",
     "url": ""
   },
-  "generatedAt": "2026-12-02T09:42:58",
+  "generatedAt": "2026-12-04T09:53:08",
   "posts": [
+    {
+      "slug": "beyond-20-billion-2027",
+      "title": "20억 원을 들여 막은 자리, 이미 금이 간 시험을 묻는다",
+      "category": "Edu",
+      "date": "2026-12-04",
+      "summary": "2027학년도 수능 부정행위 방지에만 20억 원이 추가로 쓰였지만, 대학생 절반 이상은 올해 대입을 신뢰하지 않는다고 답했다. 전파 차단과 처벌 강화가 닿지 못하는 빈틈 앞에서, 시험의 방식 자체를 묻는 목소리가 커지고 있다.",
+      "cover": "assets/hero.jpg",
+      "tags": [
+        "수능",
+        "AI 부정행위",
+        "내신",
+        "평가혁신",
+        "교육정책"
+      ],
+      "author": "양갱",
+      "featured": false,
+      "minutes": 3,
+      "file": "posts/beyond-20-billion-2027.md"
+    },
     {
       "slug": "beyond-watermarks-2027",
       "title": "워터마크와 금속탐지기 너머, 왜 수능만 논의에서 빠졌는가",
