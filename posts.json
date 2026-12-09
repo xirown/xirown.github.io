@@ -5,8 +5,27 @@
     "author": "양갱",
     "url": ""
   },
-  "generatedAt": "2026-12-04T09:59:28",
+  "generatedAt": "2026-12-09T10:21:24",
   "posts": [
+    {
+      "slug": "how-to-end-suneung",
+      "title": "탐지기를 내려놓고, 수능을 어떻게 끝낼 것인가",
+      "category": "Edu",
+      "date": "2026-12-09",
+      "summary": "금속탐지기와 처벌 강화로 공정성을 붙들려는 사이, 시험 자체를 묻는 목소리가 커지고 있다. 수능 폐지가 진짜 대안이 되려면 무엇이 함께 가야 하는지 짚는다.",
+      "cover": "assets/hero.jpg",
+      "tags": [
+        "수능폐지",
+        "AI부정행위",
+        "대학서열",
+        "대입개편",
+        "교육"
+      ],
+      "author": "양갱",
+      "featured": false,
+      "minutes": 3,
+      "file": "posts/how-to-end-suneung.md"
+    },
     {
       "slug": "beyond-20-billion-2027",
       "title": "20억 원을 들여 막은 자리, 이미 금이 간 시험을 묻는다",

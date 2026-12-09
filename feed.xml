@@ -5,8 +5,16 @@
     <link>https://xirown.github.io/</link>
     <description>일상과 생각, 작업의 기록을 천천히 쌓아 두는 개인 블로그.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://xirown.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>탐지기를 내려놓고, 수능을 어떻게 끝낼 것인가</title>
+      <link>https://xirown.github.io/post.html?slug=how-to-end-suneung</link>
+      <guid isPermaLink="true">https://xirown.github.io/post.html?slug=how-to-end-suneung</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+      <category>Edu</category>
+      <description>금속탐지기와 처벌 강화로 공정성을 붙들려는 사이, 시험 자체를 묻는 목소리가 커지고 있다. 수능 폐지가 진짜 대안이 되려면 무엇이 함께 가야 하는지 짚는다.</description>
+    </item>
     <item>
       <title>20억 원을 들여 막은 자리, 이미 금이 간 시험을 묻는다</title>
       <link>https://xirown.github.io/post.html?slug=beyond-20-billion-2027</link>
