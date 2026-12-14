@@ -19,3 +19,7 @@ featured: false
 
 2026년 12월 14일
 배연경
+
+## 원문
+
+![삼권분립은 면죄부가 아니다 대자보](assets/daeja-three-branches-20261214.png)
