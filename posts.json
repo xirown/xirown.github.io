@@ -5,8 +5,27 @@
     "author": "양갱",
     "url": ""
   },
-  "generatedAt": "2026-12-09T10:21:24",
+  "generatedAt": "2026-12-14T18:54:24",
   "posts": [
+    {
+      "slug": "three-branches-is-not-indulgence",
+      "title": "삼권분립은 면죄부가 아니다 — 지금 대학가 대자보가 외면하는 것들",
+      "category": "Main",
+      "date": "2026-12-14",
+      "summary": "조희대 대법원장 탄핵을 규탄하는 대학가 대자보들이 '사법부 독립'을 외치는 사이, 정작 탄핵의 사유는 사라졌다. 삼권분립은 권력의 성역이 아니라 상호견제의 원리라는 점을 다시 묻는다.",
+      "cover": "assets/hero.jpg",
+      "tags": [
+        "삼권분립",
+        "조희대탄핵",
+        "상호견제",
+        "대학대자보",
+        "사법부"
+      ],
+      "author": "양갱",
+      "featured": false,
+      "minutes": 3,
+      "file": "posts/three-branches-is-not-indulgence.md"
+    },
     {
       "slug": "how-to-end-suneung",
       "title": "탐지기를 내려놓고, 수능을 어떻게 끝낼 것인가",
